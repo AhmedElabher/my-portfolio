@@ -1,0 +1,109 @@
+.cards {
+  background-image: url(../Images/Landing.jpg);
+  background-size: cover;
+}
+.cards .cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  /* justify-content: space-between; */
+  margin-left: 50px;
+  margin-right: 50px;
+}
+.cards .text {
+  text-align: center;
+}
+.cards .text h3 {
+  font-family: fantasy;
+  letter-spacing: 8px;
+  font-size: 70px;
+}
+.cards-container div {
+  background-color: #888a8b50;
+  margin: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+  margin-bottom: 50px;
+  margin: 20px auto;
+}
+.cards-container div:hover {
+  box-shadow: 0px 0px 20px 0px blue;
+}
+.cards-container img {
+  width: 500px;
+  height: 300px;
+  border-radius: 15px;
+  padding-top: 25px;
+  padding-left: 25px;
+  padding-right: 25px;
+  cursor: pointer;
+}
+.cards-container div p {
+  text-align: center;
+  padding: 15px;
+  transition: 0.3s;
+}
+.cards-container div p:hover {
+  font-weight: bold;
+}
+
+@media (max-width: 390px) {
+  .cards .cards-container {
+    margin: auto;
+  }
+  .cards .text h3 {
+    font-size: 33px;
+    letter-spacing: 4px;
+  }
+  .cards-container img {
+    width: 250px;
+    height: 150px;
+    border-radius: 15px;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    cursor: pointer;
+  }
+  .cards-container div {
+    margin: 20px auto;
+  }
+  .cards-container div p {
+    padding: 5px;
+  }
+}
+@media (min-width: 391px) and (max-width: 990px) {
+  .cards .cards-container {
+    margin: auto;
+  }
+  .cards .text h3 {
+    font-size: 45px;
+    letter-spacing: 6px;
+  }
+  .cards-container img {
+    width: 300px;
+    height: 200px;
+  }
+  .cards-container div {
+    margin: 20px auto;
+  }
+  .cards-container div p {
+    padding: 5px;
+  }
+}
+@media (min-width: 991px) and (max-width: 1280px) {
+  .cards .cards-container {
+    margin: auto;
+  }
+  .cards .text h3 {
+    font-size: 50px;
+  }
+  .cards-container img {
+    width: 350px;
+    height: 250px;
+  }
+  .cards-container div {
+    margin: 20px auto;
+  }
+  .cards-container div p {
+    padding: 10px;
+  }
+}

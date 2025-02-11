@@ -1,0 +1,207 @@
+.landing {
+  background-image: url(../Images/Landing.jpg);
+  background-size: cover;
+  height: 100vh;
+  position: relative;
+}
+.landing .landing-container {
+  margin-left: 50px;
+  margin-right: 50px;
+}
+.landing .landing-text {
+  text-align: center;
+}
+.landing .landing-text h3 {
+  font-family: fantasy;
+  letter-spacing: 5px;
+  font-size: 70px;
+}
+.landing .landing-text p {
+  font-size: 25px;
+  margin-bottom: 80px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: bold;
+}
+.landing .github .Link {
+  cursor: pointer;
+  background-color: #888a8b50;
+  color: white;
+  font-size: 30px;
+  padding: 22px;
+  border-radius: 25px;
+  border: none;
+  text-decoration: none;
+  transition: 0.3s;
+  margin-right: 50px;
+  height: fit-content;
+  font-weight: bold;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.landing .github .Link:hover {
+  border-top-left-radius: 0;
+  border-bottom-right-radius: 0;
+  box-shadow: 0px 0px 20px 0px blue;
+}
+.landing .github {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.landing .github img {
+  border-radius: 50%;
+  transition: 0.3s;
+  cursor: pointer;
+  width: 200px;
+}
+.landing .github img:hover {
+  box-shadow: 0px 0px 20px 0px blue;
+}
+.landing .github h3 {
+  font-family: cursive;
+  font-size: 30px;
+}
+
+.landing .skills {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+.landing .skills .html,
+.landing .skills .tailwind,
+.landing .skills .javascript {
+  width: 100px;
+  border-radius: 25%;
+  margin: 40px;
+}
+.landing .skills .bootstrap {
+  width: 130px;
+  border-radius: 25%;
+}
+.landing .skills .react {
+  width: 180px;
+}
+.landing .skills .css {
+  width: 130px;
+}
+@media (max-width: 390px) {
+  .landing .landing-text h3 {
+    font-size: 30px;
+  }
+  .landing .landing-text p {
+    font-size: 15px;
+    margin-bottom: 80px;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+      sans-serif;
+    font-weight: bold;
+  }
+  .landing .skills .html,
+  .landing .skills .tailwind,
+  .landing .skills .javascript {
+    width: 50px;
+    border-radius: 25%;
+    margin: 25px;
+  }
+  .landing .skills .bootstrap {
+    width: 65px;
+    border-radius: 25%;
+  }
+  .landing .skills .react {
+    width: 100px;
+  }
+  .landing .skills .css {
+    width: 65px;
+  }
+  .landing .github .Link {
+    font-size: 18px;
+    padding: 13px;
+    border-radius: 25px;
+  }
+  .landing .github img {
+    width: 100px;
+  }
+  .landing .skills {
+    margin-top: -30px;
+  }
+  .landing .github {
+    margin-top: -30px;
+  }
+}
+@media (min-width: 391px) and (max-width: 590px) {
+  .landing .landing-text {
+    margin-top: 50px;
+  }
+  .landing .landing-text h3 {
+    font-size: 45px;
+  }
+  .landing .landing-text p {
+    font-size: 20px;
+    margin-bottom: 80px;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+      sans-serif;
+    font-weight: bold;
+  }
+  .landing .skills .html,
+  .landing .skills .tailwind,
+  .landing .skills .javascript {
+    width: 60px;
+    border-radius: 25%;
+    margin: 25px;
+  }
+  .landing .skills .bootstrap {
+    width: 75px;
+    border-radius: 25%;
+  }
+  .landing .skills .react {
+    width: 100px;
+  }
+  .landing .skills .css {
+    width: 75px;
+  }
+  .landing .github .Link {
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 25px;
+  }
+  .landing .github img {
+    width: 110px;
+  }
+  .landing .skills {
+    margin-top: -25px;
+  }
+  .landing .github {
+    margin-top: -25px;
+  }
+}
+@media (min-width: 591px) and (max-width: 1280px) {
+  .landing .landing-text h3 {
+    font-size: 50px;
+  }
+  .landing .skills .html,
+  .landing .skills .tailwind,
+  .landing .skills .javascript {
+    width: 80px;
+    border-radius: 25%;
+    margin: 25px;
+  }
+  .landing .skills .bootstrap {
+    width: 110px;
+    border-radius: 25%;
+  }
+  .landing .skills .react {
+    width: 170px;
+  }
+  .landing .skills .css {
+    width: 110px;
+  }
+  .landing .github .Link {
+    font-size: 20px;
+    padding: 18px;
+    border-radius: 25px;
+  }
+  .landing .github img {
+    width: 130px;
+  }
+}

@@ -1,0 +1,132 @@
+.nav {
+  background-color: #000b17;
+
+  position: relative;
+}
+.nav .nav-container {
+  margin-left: 50px;
+  margin-right: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+.nav .logo {
+  cursor: pointer;
+  padding: 15px;
+  margin-top: 15px;
+}
+.nav .logo .h3 {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+.nav .links {
+  display: block;
+}
+
+.nav .links ul {
+  display: flex;
+}
+.nav .links ul li {
+  margin-left: 30px;
+  text-decoration: none;
+  list-style: none;
+  padding: 15px;
+}
+.nav .links ul li:last-of-type {
+  background-color: #888a8b50;
+  padding: 15px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.nav .links ul li:last-of-type:hover {
+  border-radius: 0;
+}
+.nav .links ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+.nav .links ul li a:hover {
+  font-weight: bold;
+}
+/* Icon */
+.nav .links .icon {
+  width: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  cursor: pointer;
+  margin: 20px auto;
+  display: none;
+  padding: 15px;
+}
+.nav .links .icon span {
+  background-color: black;
+  margin-bottom: 5px;
+  transition: 0.3s;
+}
+
+.nav .links .icon span:first-child {
+  height: 3px;
+  width: 100%;
+  background-color: white;
+}
+
+.nav .links .icon span:nth-child(2) {
+  width: 90%;
+  height: 3px;
+  transition: 0.3s;
+  background-color: white;
+}
+
+.nav .links .icon span:last-child {
+  height: 4px;
+  width: 100%;
+  background-color: white;
+}
+.nav .links .icon span:nth-child(2) {
+  width: 100%;
+}
+.nav .links .icon span {
+  /* margin-bottom: 7px; */
+}
+/* Icon */
+@media (max-width: 767px) {
+  .nav .logo .h3 {
+    font-size: 18px;
+  }
+  .nav .nav-container {
+    margin-left: 25px;
+    margin-right: 25px;
+  }
+  .nav .links ul {
+    display: none;
+  }
+  .nav .links .icon {
+    display: flex;
+    transition: 5s;
+  }
+  .nav .links:hover ul {
+    display: block;
+    position: absolute;
+    right: 0px;
+    top: 50px;
+  }
+  .nav .links:hover ul li {
+    padding: 15px;
+    text-align: center;
+    background-color: #888a8b50;
+  }
+  .nav .links ul li:last-of-type {
+    background-color: #888a8b50;
+    padding: 15px;
+    border-radius: unset;
+    font-weight: unset;
+    transition: unset;
+  }
+  .nav .links ul li:last-of-type:hover {
+    border-radius: unset;
+  }
+}
