@@ -1,16 +1,18 @@
 {
   "files": {
     "main.css": "/my-portfolio/static/css/main.5e92384a.css",
-    "main.js": "/my-portfolio/static/js/main.33a9fadf.js",
+    "main.js": "/my-portfolio/static/js/main.31dc10da.js",
     "static/js/488.7465e5a0.chunk.js": "/my-portfolio/static/js/488.7465e5a0.chunk.js",
     "static/media/Landing.jpg": "/my-portfolio/static/media/Landing.eed66e74bd0ebfaa2b28.jpg",
+    "static/media/movie.png": "/my-portfolio/static/media/movie.c3f681952115418ec6fd.png",
     "static/media/MY CV_page-0001.jpg": "/my-portfolio/static/media/MY CV_page-0001.d10aec381ecadda9d37b.jpg",
+    "static/media/HTML.CSS2.png": "/my-portfolio/static/media/HTML.CSS2.9631d9e07006a040871f.png",
+    "static/media/e-commerce.png": "/my-portfolio/static/media/e-commerce.509683b1482f125c87de.png",
+    "static/media/HTML.CSS.JavaScript2.png": "/my-portfolio/static/media/HTML.CSS.JavaScript2.722fb43352b15e2dfb2a.png",
+    "static/media/HTML.CSS.JavaScript.png": "/my-portfolio/static/media/HTML.CSS.JavaScript.f90afd6db0405d5edab6.png",
+    "static/media/HTML.CSS.JavaScript3.png": "/my-portfolio/static/media/HTML.CSS.JavaScript3.6c63db252ac23987760e.png",
     "static/media/HTML.CSS.JPG": "/my-portfolio/static/media/HTML.CSS.bb68fd592c49bfa6ac32.JPG",
-    "static/media/React.JPG": "/my-portfolio/static/media/React.f621540009357995df2c.JPG",
-    "static/media/HTML.CSS2.JPG": "/my-portfolio/static/media/HTML.CSS2.15b99fd9bf133c979fc7.JPG",
-    "static/media/HTML.CSS.JavaScript2.JPG": "/my-portfolio/static/media/HTML.CSS.JavaScript2.18d0fae81575baa2ac00.JPG",
-    "static/media/HTML.CSS.JavaScript3.JPG": "/my-portfolio/static/media/HTML.CSS.JavaScript3.1e69f72f6588cda8378b.JPG",
-    "static/media/HTML.CSS.JavaScript.JPG": "/my-portfolio/static/media/HTML.CSS.JavaScript.f994c4daa16fc951e02c.JPG",
+    "static/media/e-prime.JPG": "/my-portfolio/static/media/e-prime.9bd482a153e8e2401e4b.JPG",
     "static/media/css.png": "/my-portfolio/static/media/css.59e427a05f5fd01b248b.png",
     "static/media/react.png": "/my-portfolio/static/media/react.b2a87a53ea8d7ca82ba3.png",
     "static/media/tailwind.jpg": "/my-portfolio/static/media/tailwind.6682d844698395e0920e.jpg",
@@ -18,11 +20,11 @@
     "static/media/JavaScript.png": "/my-portfolio/static/media/JavaScript.266bd9fb2663dcc057b4.png",
     "index.html": "/my-portfolio/index.html",
     "main.5e92384a.css.map": "/my-portfolio/static/css/main.5e92384a.css.map",
-    "main.33a9fadf.js.map": "/my-portfolio/static/js/main.33a9fadf.js.map",
+    "main.31dc10da.js.map": "/my-portfolio/static/js/main.31dc10da.js.map",
     "488.7465e5a0.chunk.js.map": "/my-portfolio/static/js/488.7465e5a0.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.5e92384a.css",
-    "static/js/main.33a9fadf.js"
+    "static/js/main.31dc10da.js"
   ]
 }
